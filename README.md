@@ -50,14 +50,18 @@ Next time, **Reopen** on the start page opens your last project.
 
 Nothing leaves your computer. See the [privacy policy](PRIVACY.md).
 
-## Work on the code
+## For developers
 
-The LaTeX engine is too big for the files here. Take the folder `engine` from the zip of the release and put it next to `manifest.json`. Then load this folder in Chrome as above. After a change, click the reload arrow on `chrome://extensions`.
+The LaTeX engine is too big for GitHub, so it's only in the release zip. To work on the code, copy the `engine` folder from that zip into this project, then load the project in Chrome as described above.
 
-There is no build step for the extension itself. The scripts in `build/` make the parts that were changed for LaTeXMex: `shrink-engine.js` the smaller engine, `fonts.sh` the font archives, and `package.ps1` the zip.
+The scripts in `build/` show how the engine, the fonts and the zip were made.
 
-Questions and problems are welcome under [Issues](../../issues).
+## Questions or problems?
+
+Open an issue under [Issues](https://github.com/ropimen/LaTeXMex/issues).
 
 ## Licence
 
 LaTeXMex is free software under the GNU Affero General Public License, version 3: see `LICENSE`. The **Licences** button on the start page shows them all. The software included in it has its own licences: see `THIRD_PARTY_LICENSES` and the folder `licenses/`.
+
+LaTeXMex is an independent project. It is not affiliated with or endorsed by the LaTeX Project.
