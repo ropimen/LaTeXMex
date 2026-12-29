@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LaTeXMex</title>
+  <link rel="icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="vendor/pdfjs/web/pdf_viewer.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script type="module" src="viewer.js"></script>
+</head>
+<body>
+  <header>
+    <button id="folder" title="Open another project"><img src="icons/icon.svg" alt=""><span id="foldername">Open folder</span></button>
+    <select id="main" aria-label="Main file" hidden></select>
+    <div id="tools" hidden>
+      <button id="out" aria-label="Zoom out">−</button>
+      <span id="zoom"></span>
+      <button id="in" aria-label="Zoom in">+</button>
+      <button id="fit">Fit width</button>
+      <label>Page <input id="page" type="number" min="1" value="1"></label>
+      <span id="pages"></span>
+      <button id="contents" hidden>Contents</button>
+      <button id="find" title="Ctrl+F">Find</button>
+      <button id="save" title="Ctrl+S">Save PDF</button>
+    </div>
+    <span id="status" role="status" data-state="loading"></span>
+  </header>
+  <div id="findbar" role="search" hidden>
+    <input id="query" type="search" placeholder="Find in the PDF" aria-label="Find in the PDF">
+    <button id="previous" aria-label="Previous match">↑</button>
+    <button id="next" aria-label="Next match">↓</button>
+    <span id="matches" role="status"></span>
+  </div>
+  <details id="problems" hidden>
+    <summary><span id="count"></span> <button id="usefonts" title="Chrome asks for permission once. The fonts stay on this computer." hidden>Use this computer's fonts</button></summary>
+    <ul id="list"></ul>
+    <details id="log"><summary>Show log</summary><pre id="logtext"></pre></details>
+  </details>
+  <div id="work">
+  <nav id="outline" aria-label="Contents" hidden></nav>
+  <main id="pdf">
+    <div id="start" hidden>
+      <div class="brand">
+        <img src="icons/icon.svg" alt="">
+        <div><h1>LaTeXMex</h1><p>Save your .tex file, see the PDF.</p></div>
+      </div>
+      <button id="reopen" class="tile" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg>
+        <span><b>No project to reopen yet</b><small>Your last project will appear here</small></span>
+      </button>
+      <div class="pair">
+        <button id="choose" class="tile main">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span><b>Open a new project</b><small>Choose the folder with the .tex files</small></span>
+        </button>
+        <button id="example" class="tile">
+          <img src="icons/icon.svg" alt="">
+          <span><b>Try an example</b><small>No project at hand?</small></span>
+        </button>
+      </div>
+      <div class="foot">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Files are only read, never changed, and stay on this computer.</span>
+        <button id="showlicences" class="small">Licences</button>
+      </div>
+    </div>
+    <div id="source" role="status" hidden>
+      <strong id="place"></strong>
+      <button id="copy" title="In VS Code: Ctrl+P, paste, Enter">Copy</button>
+      <span id="line"></span>
+    </div>
+  </main>
+  </div>
+  <dialog id="licences" aria-labelledby="licencestitle">
+    <div>
+      <h2 id="licencestitle">Licences</h2>
+      <button id="licencesback" class="small" hidden>Back</button>
+      <button id="licencesclose" class="small">Close</button>
+    </div>
+    <pre id="licencetext" tabindex="0"></pre>
+  </dialog>
+</body>
+</html>

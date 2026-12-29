@@ -1,0 +1,82 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,graphicx,booktabs,xcolor,pgfplots}
+\usepackage[skip=6pt]{caption}
+\usepackage[colorlinks,allcolors=blue!60!black]{hyperref}
+\usepackage{fontspec,xeCJK}
+\pgfplotsset{compat=1.18}
+\definecolor{shell}{HTML}{F6B73C}
+\definecolor{lettuce}{HTML}{3FA34D}
+
+% These fonts are included in LaTeXMex.
+\newfontfamily\world{LinLibertine_R.otf}
+\setCJKmainfont{FandolSong-Regular.otf}
+\newCJKfontfamily\japanese{HaranoAjiMincho-Regular.otf}
+\newcommand{\hebrew}[1]{{\world\TeXXeTstate=1\beginR#1\endR}}
+
+\title{Tacos as a Unit of Academic Progress\\[4pt]\large A \TeX-Mex Study}
+\author{The LaTeXMex Test Kitchen}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We show that papers are not written with coffee, as was long believed, but with tacos.
+All data in this example are made up. The hunger was real.
+\textbf{To open your own project}, click the folder name at the top left and choose the folder
+with your \texttt{.tex} files. Each time you save a file, in any editor, the PDF updates by
+itself.
+\end{abstract}
+
+\section{Introduction}
+\TeX{} gave us beautiful formulas~\cite{knuth1984}, and \LaTeX{} gave us something to do while
+avoiding the actual writing~\cite{lamport1994}. Neither explains what to eat meanwhile. Earlier
+work on overfilled burritos ended in \textit{structural failure}~\cite{burrito}, and the leading
+expert told us that we were \textbf{folding it wrong}~\cite{abuela}.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=2.6cm]{figures/taco.png}
+  \caption{The experimental setup, moments before it was eaten.}
+  \label{fig:setup}
+\end{figure}
+
+Our setup is in Figure~\ref{fig:setup}, and the results are in Section~\ref{sec:results}.
+Double-click any text to see its file and line.
+
+\section{Formulas}
+Some truths are short, like $e^{i\pi} + 1 = 0$ and $\text{taco} + \text{taco} > \text{taco}$.
+Others need their own line:
+\begin{align}
+  x_{1,2} &= \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+    && \text{(two solutions: mild and spicy)} \\
+  \int_{-\infty}^{\infty} e^{-x^2}\,dx &= \sqrt{\pi}
+    && \text{(the area under a perfect taco)}
+\end{align}
+
+\section{Languages}
+Good news travels in every alphabet:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{ll}
+  \toprule
+  English    & The PDF updates every time you save. \\
+  Italian    & Il PDF si aggiorna a ogni salvataggio. \\
+  Polish     & {\world PDF aktualizuje się przy każdym zapisie.} \\
+  Vietnamese & {\world PDF được cập nhật mỗi khi bạn lưu.} \\
+  Greek      & {\world Το PDF ενημερώνεται σε κάθε αποθήκευση.} \\
+  Russian    & {\world PDF обновляется при каждом сохранении.} \\
+  Hebrew     & \hebrew{הקובץ מתעדכן בכל שמירה.} \\
+  Chinese    & 每次保存时，PDF 都会自动更新。 \\
+  Japanese   & {\japanese 保存するたびに PDF が更新されます。} \\
+  \bottomrule
+\end{tabular}
+\end{center}
+
+\input{sections/results}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

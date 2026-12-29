@@ -1,0 +1,11 @@
+% Written for latexMex, in place of the file of the same name in the package cyrillic:
+% it uses only the letter sizes that are included, scaled for the others.
+\ProvidesFile{t2acmtt.fd}[2026/12/28 latexMex: Cyrillic typewriter]
+\DeclareFontFamily{T2A}{cmtt}{\hyphenchar\font\m@ne}
+\DeclareFontShape{T2A}{cmtt}{m}{n}{<-8.5>latt0800<8.5-9.5>latt0900<9.5->latt1000}{}
+\DeclareFontShape{T2A}{cmtt}{m}{it}{<->ssub*cmtt/m/n}{}
+\DeclareFontShape{T2A}{cmtt}{m}{sl}{<->ssub*cmtt/m/n}{}
+\DeclareFontShape{T2A}{cmtt}{m}{sc}{<->ssub*cmtt/m/n}{}
+\DeclareFontShape{T2A}{cmtt}{bx}{n}{<->ssub*cmtt/m/n}{}
+\DeclareFontShape{T2A}{cmtt}{b}{n}{<->ssub*cmtt/m/n}{}
+\endinput

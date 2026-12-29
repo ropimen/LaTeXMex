@@ -1,0 +1,43 @@
+\section{Results}
+\label{sec:results}
+We counted pages and tacos in the week before a deadline. Table~\ref{tab:tacos} and
+Figure~\ref{fig:tacos} show that both explode at the last moment. The average,
+\begin{equation}
+  \bar{t} = \frac{1}{n} \sum_{i=1}^{n} t_i = \frac{1 + 3 + 8 + 20}{4} = 8 \text{ tacos per day},
+\end{equation}
+is well above the recommended dose, which nobody has dared to look up.
+
+\begin{table}[h]
+  \centering
+  \caption{Progress before a deadline.}
+  \label{tab:tacos}
+  \begin{tabular}{lrrl}
+    \toprule
+    Days left & Pages written & Tacos eaten & Mood \\
+    \midrule
+    7 & 0  & 1  & Plenty of time \\
+    3 & 1  & 3  & Choosing a font \\
+    1 & 4  & 8  & Extra salsa \\
+    0 & 12 & 20 & One with the taco \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[ybar, bar width=14pt, width=11cm, height=6.2cm, ymin=0, ymax=24,
+        symbolic x coords={7,3,1,0}, xtick=data, enlarge x limits=0.18,
+        xlabel={Days until the deadline}, ylabel={Count},
+        nodes near coords, axis lines*=left, legend pos=north west, legend cell align=left]
+      \addplot[fill=lettuce, draw=none] coordinates {(7,0) (3,1) (1,4) (0,12)};
+      \addplot[fill=shell, draw=none] coordinates {(7,1) (3,3) (1,8) (0,20)};
+      \legend{Pages written, Tacos eaten}
+    \end{axis}
+  \end{tikzpicture}
+  \caption{Pages follow tacos. Correlation is not causation, but it is delicious.}
+  \label{fig:tacos}
+\end{figure}
+
+\section{Conclusion}
+More tacos are needed. We are applying for funding.

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- page -->
+  <path fill="#1f5fbf" d="M36 0h42l18 18v70H28V8a8 8 0 0 1 8-8z"/>
+  <path fill="#9cc2f7" d="M78 0l18 18H78z"/>
+  <path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" d="M42 20h20M42 36h40"/>
+  <!-- lettuce -->
+  <g fill="#3fa34d">
+    <circle cx="14" cy="106" r="12"/>
+    <circle cx="24" cy="85" r="12"/>
+    <circle cx="42" cy="71" r="12"/>
+    <circle cx="64" cy="66" r="12"/>
+    <circle cx="86" cy="71" r="12"/>
+    <circle cx="104" cy="85" r="12"/>
+    <circle cx="114" cy="106" r="12"/>
+  </g>
+  <!-- taco shell with the TeX logo -->
+  <path fill="#f6b73c" d="M8 120a56 58 0 0 1 112 0a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/>
+  <path fill="none" stroke="#7a3b00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M32 84h20M42 84v26M72 91H60v26h12M60 104h10M80 84l16 26M96 84L80 110"/>
+</svg>

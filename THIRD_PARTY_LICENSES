@@ -1,0 +1,97 @@
+LaTeXMex contains files from these projects. They are unmodified, except where a change is stated.
+Full licence texts: AGPL-3.0 in LICENSE, Apache-2.0 in vendor/pdfjs/LICENSE, the others in licenses/.
+
+engine/busytex.js, engine/busytex.wasm, engine/busytex_pipeline.js,
+engine/texlive-extra.js, engine/texlive-extra.data,
+engine/busytex_biber.js, engine/biber.js, engine/biber.wasm, engine/biber.data
+  TeXlyre BusyTeX build, https://github.com/TeXlyre/texlyre-busytex-build
+  Release build_wasm_46ebb6216a5c1fe63dd1dc885831d1a8cef2dc86_31802832436_1;
+  busytex_pipeline.js from commit b94d6d2996bdd417aa3ace1ba31600f4a4060203.
+  Licence: AGPL-3.0, https://www.gnu.org/licenses/agpl-3.0.html
+  Copyright (c) 2026 Fares Abawi. Notice: licenses/NOTICE-TeXlyre-BusyTeX.txt
+  Changed for LaTeXMex on 2026-12-29: texlive-extra.js and texlive-extra.data were packed
+  again without 2563 files that LaTeXMex doesn't use. The other files in them are unmodified,
+  except the file list ls-R, which no longer names the files left out. Left out:
+    fonts/afm, except fonts/afm/urw
+    fonts/source
+    tex/context/third
+    tex/latex-dev
+    tex/optex, except tex/optex/pdfextra/pdfextra.opm
+  The complete original, with all these files, is in the release named above.
+  Based on BusyTeX (MIT), https://github.com/busytex/busytex
+  The compiled files also contain TeX Live programs and packages, each under
+  its own licence: https://www.tug.org/texlive/copying.html
+  Biber: Artistic License 2.0 (licenses/Artistic-2.0-Biber.txt), https://github.com/plk/biber
+  Perl (inside Biber): Artistic License (licenses/Artistic-1.0-Perl.txt) or GPL,
+    https://dev.perl.org/licenses/
+
+tex/IEEEtran.cls, tex/IEEEtran.bst
+  Michael Shell, https://ctan.org/pkg/ieeetran
+  Licence: LaTeX Project Public License. See the header of each file.
+
+Other files in tex/, unmodified, from the TeX Live 2026 archive
+  (https://mirror.ctan.org/systems/texlive/tlnet/archive/), downloaded 2026-12-28.
+  algorithm.sty, algorithmic.sty: Peter Williams, Rogerio Brito. LGPL 2 or later
+    (licenses/LGPL-2.1.txt).
+  algorithmicx.sty, algpseudocode.sty, algcompatible.sty, algc.sty, algpascal.sty,
+  algmatlab.sty: Szasz Janos. LaTeX Project Public License.
+  algorithm2e.sty: Christophe Fiorio. LaTeX Project Public License.
+  physics.sty: LaTeX Project Public License.
+  mhchem.sty: Martin Hensel. LaTeX Project Public License.
+  chemgreek.sty: Clemens Niederberger. LaTeX Project Public License.
+  The files of these packages. Authors and notices are inside the files, and each
+  package has a page at https://ctan.org/pkg/<name>
+  - LaTeX Project Public License (https://www.latex-project.org/lppl/):
+    elsarticle, els-cas-templates (with tex/thumbnails/), revtex, revtex4-1, aastex,
+    mnras, apa7 (with tex/config/), biblatex-ieee, biblatex-apa, biblatex-nature,
+    biblatex-chicago, multibib, bibunits, thmtools, derivative, diffcoeff, commath,
+    tensor, mathdots, bussproofs, complexity, cryptocode, chemformula,
+    nicematrix (7.7, from https://texlive.info/tlnet-archive/2026/03/05/tlnet/archive/)
+  - Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/):
+    llncs, quantikz
+  - MIT License: accents (text at the end of tex/accents.sty)
+  - Public domain: epsf
+  - acmart: LaTeX Project Public License
+
+engine/fonts.tar
+  Files of these packages, unmodified, from the same TeX Live 2026 archive, 2026-12-28.
+  Left out: .afm, .pfm and .mf files and documentation.
+  newtx: Michael Sharpe and others. LaTeX Project Public License 1.3; see
+    https://ctan.org/pkg/newtx for the licences of the fonts it is based on.
+  inconsolata: Raph Levien, Michael Sharpe. SIL Open Font License, Apache 2.0 and
+    LaTeX Project Public License 1.3; see https://ctan.org/pkg/inconsolata
+  stmaryrd: LaTeX Project Public License; see https://ctan.org/pkg/stmaryrd
+  doublestroke: Olaf Kummer. "You may use and distribute these fonts as you like. You may
+    modify these fonts as long as you do not rename the files to one of those names that
+    Donald E. Knuth chose for the Computer Modern fonts."
+  kastrup (binhex.tex): (c) 2001 David Kastrup. Free; see https://ctan.org/pkg/binhex
+  cyrillic: (c) 1993-2019 The LaTeX Project and others. LaTeX Project Public License 1.3c.
+    t2acmr.fd, t2acmss.fd and t2acmtt.fd are not its files: they were written for LaTeXMex.
+  babel-russian: (c) 2011-2021 Igor A. Kotelnikov. LaTeX Project Public License 1.3c.
+  lhcyr: only the 16 metric files (.tfm) in lh-t2a, made from the LH fonts, which are under the
+    LaTeX Project Public License; see https://ctan.org/pkg/lh
+
+engine/cjk.tar
+  Files of these packages, for Chinese and Japanese. Each has a page at
+  https://ctan.org/pkg/<name>
+  - LaTeX Project Public License 1.3c:
+    ctex: (c) 2003-2026 CTEX.ORG and others
+    xecjk: (c) 2007-2010 Wenchang Sun, 2009-2022 Leo Liu, 2012-2022 Qing Lee, 2026 Liam Huang
+    zhnumber: (c) 2012, 2014-2022 Qing Lee, 2026 Liam Huang
+  - BSD 2-Clause License (licenses/BSD-bxjscls.txt, licenses/BSD-jlreq.txt):
+    bxjscls: (c) 1993-2022 The LaTeX3 Project and others, 1995-1999 ASCII Corporation,
+      1999-2016 Haruhiko Okumura, 2013-2026 Takayuki Yato,
+      2016-2025 Japanese TeX Development Community
+    jlreq: (c) 2017-2026 Noriyuki Abe
+  - BSD-style license (licenses/BSD-luatexja.txt): luatexja, (c) 2011-2026 The LuaTeX-ja project
+  - MIT License (licenses/MIT-zxjatype.txt): zxjatype, (c) 2009-2020 Takayuki Yato
+  - SIL Open Font License: haranoaji (fonts), (c) 2019-2025 Masamichi Hosoda
+  - GNU General Public License 3 with font exception: fandol (fonts)
+  Written for LaTeXMex: the files in tex/luatex/latexmex/.
+  Made by LuaLaTeX from the haranoaji fonts and luatexja: the files in texmf-var/.
+
+vendor/pdfjs/
+  pdf.js 6.5.438, Mozilla, https://github.com/mozilla/pdf.js
+  Licence: Apache-2.0, see vendor/pdfjs/LICENSE.
+  Image decoders: see the LICENSE_* files in vendor/pdfjs/wasm/.
+  Character tables: see vendor/pdfjs/cmaps/LICENSE.

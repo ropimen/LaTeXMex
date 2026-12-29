@@ -1,0 +1,19 @@
+# Temporary tests. They can contain files that must not be shared, such as Windows fonts.
+.test-tmp/
+
+# Working notes
+latexMex.md
+PLAN.md
+
+# Local test papers, not for sharing.
+example2/
+example-arial/
+
+# The package for the Chrome Web Store and the GitHub release
+dist/
+
+# The LaTeX engine: GitHub refuses files over 100 MB. It is in the zip of the release.
+engine/
+
+# From an older example, not used any more
+example/figures/bars.png

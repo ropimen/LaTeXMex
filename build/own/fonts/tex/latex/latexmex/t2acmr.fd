@@ -1,0 +1,14 @@
+% Written for latexMex, in place of the file of the same name in the package cyrillic:
+% it uses only the letter sizes that are included, scaled for the others.
+\ProvidesFile{t2acmr.fd}[2026/12/28 latexMex: Cyrillic roman]
+\DeclareFontFamily{T2A}{cmr}{}
+\DeclareFontShape{T2A}{cmr}{m}{n}{<-8>larm0700<8-9.5>larm0900<9.5->larm1000}{}
+\DeclareFontShape{T2A}{cmr}{m}{it}{<-9.5>lati0900<9.5->lati1000}{}
+\DeclareFontShape{T2A}{cmr}{m}{sl}{<-9.5>lasl0900<9.5->lasl1000}{}
+\DeclareFontShape{T2A}{cmr}{m}{sc}{<->lacc1000}{}
+\DeclareFontShape{T2A}{cmr}{bx}{n}{<-8>labx0700<8-9.5>labx0900<9.5->labx1000}{}
+\DeclareFontShape{T2A}{cmr}{b}{n}{<->ssub*cmr/bx/n}{}
+\DeclareFontShape{T2A}{cmr}{bx}{it}{<->ssub*cmr/bx/n}{}
+\DeclareFontShape{T2A}{cmr}{bx}{sl}{<->ssub*cmr/bx/n}{}
+\DeclareFontShape{T2A}{cmr}{bx}{sc}{<->ssub*cmr/bx/n}{}
+\endinput
